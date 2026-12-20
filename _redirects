@@ -2,3 +2,6 @@
 /about-us               /about      301
 /our-offerings          /offerings  301
 /copy-of-our-offerings  /programs   301
+
+# Photo admin: admin.littlepapillon.ca opens /admin/
+https://admin.littlepapillon.ca/  /admin/  200!
